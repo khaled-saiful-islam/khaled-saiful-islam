@@ -1,0 +1,100 @@
+{
+  "mentora": {
+    "commits": 112,
+    "languages": [
+      [
+        "Python",
+        53
+      ],
+      [
+        "TypeScript",
+        46
+      ],
+      [
+        "CSS",
+        1
+      ]
+    ]
+  },
+  "spendid": {
+    "commits": 145,
+    "languages": [
+      [
+        "TypeScript",
+        99
+      ],
+      [
+        "JavaScript",
+        1
+      ]
+    ]
+  },
+  "learnosaur": {
+    "commits": 67,
+    "languages": [
+      [
+        "TypeScript",
+        56
+      ],
+      [
+        "Python",
+        40
+      ],
+      [
+        "JavaScript",
+        2
+      ]
+    ]
+  },
+  "tailr": {
+    "commits": 59,
+    "languages": [
+      [
+        "TypeScript",
+        47
+      ],
+      [
+        "Python",
+        45
+      ],
+      [
+        "CSS",
+        5
+      ]
+    ]
+  },
+  "pelita": {
+    "commits": 82,
+    "languages": [
+      [
+        "Python",
+        75
+      ],
+      [
+        "TypeScript",
+        23
+      ],
+      [
+        "CSS",
+        2
+      ]
+    ]
+  },
+  "inventory": {
+    "commits": 11,
+    "languages": [
+      [
+        "Python",
+        92
+      ],
+      [
+        "Shell",
+        5
+      ],
+      [
+        "Makefile",
+        2
+      ]
+    ]
+  }
+}
