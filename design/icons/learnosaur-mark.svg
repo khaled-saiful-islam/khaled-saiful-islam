@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -6 128 134">
+  <defs><clipPath id="shell"><path d="M50 4C74 4 94 40 94 72C94 100 75 118 50 118C25 118 6 100 6 72C6 40 26 4 50 4Z"/></clipPath></defs>
+    <g clip-path="url(#shell)">
+      <path d="M0 0H100V122H0Z" fill="#efc06a" />
+      <path
+        d="M-2 76l13 -18l13 18l13 -18l13 18l13 -18l13 18l13 -18l13 18"
+        fill="none"
+        stroke="#c9634a"
+        stroke-width="11"
+        stroke-linejoin="round"
+      />
+    </g>
+    <path
+      d="M50 4C74 4 94 40 94 72C94 100 75 118 50 118C25 118 6 100 6 72C6 40 26 4 50 4Z"
+      fill="none"
+      stroke="#21423d"
+      stroke-width="13"
+    />
+  </svg>
